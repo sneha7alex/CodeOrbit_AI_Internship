@@ -24,7 +24,8 @@ Python, TensorFlow / Keras, NumPy, Matplotlib, Pillow, Google Colab
 Open `CodeOrbit_Image_Classification.ipynb` in Google Colab and click **Runtime → Run all**.
 
 ## Output
-![output](output.png)
+![output](img_output1.png)
+![output](img_output2.png)
 
 ## Learnings
 Learned how pretrained models can be reused to classify images without training from scratch, and how images are prepared for a model.
