@@ -22,7 +22,7 @@ Python, `re` (regular expressions), Google Colab
 Open `CodeOrbit_Chatbot.ipynb` in Google Colab and click **Runtime → Run all**.
 
 ## Output
-![output](output.png)
+![output](chatbot output.png)
 
 ## Learnings
 Learned how rule-based logic and pattern matching can drive a simple conversation, and why a fallback reply is needed.
