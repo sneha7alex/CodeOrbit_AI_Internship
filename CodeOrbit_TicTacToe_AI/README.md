@@ -23,7 +23,11 @@ Open `CodeOrbit_TicTacToe_AI.ipynb` in Google Colab and click **Runtime → Run 
 Then enter a cell number from 1 to 9 when asked.
 
 ## Output
-![output](output.png)
+![output](tictactoe_output1.png)
+![output](tictactoe_output2.png)
+![output](tictactoe_output3.png)
+![output](tictactoe_output4.png)
+
 
 ## Learnings
 Learned how the Minimax algorithm searches possible moves to make decisions, and how to detect win, loss and draw conditions.
