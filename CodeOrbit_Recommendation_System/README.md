@@ -21,7 +21,8 @@ Python, pandas, NumPy, scikit-learn, Matplotlib, Google Colab
 Open `CodeOrbit_Recommendation_System.ipynb` in Google Colab and click **Runtime → Run all**.
 
 ## Output
-![output](output.png)
+![output](recom_output1.png)
+![output](recom_output2.png)
 
 ## Learnings
 Learned how text can be turned into numbers with TF-IDF and how a similarity measure can be used to recommend items.
